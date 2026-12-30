@@ -1,0 +1,12 @@
+name: finished
+on:
+  push:
+    paths: ["trigger/**"]
+permissions:
+  contents: read
+jobs:
+  finished:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: echo QUETZAL-CI-4417
