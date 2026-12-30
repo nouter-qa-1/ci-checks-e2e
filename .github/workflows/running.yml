@@ -1,0 +1,14 @@
+name: running
+on:
+  push:
+    paths: ["trigger/**"]
+permissions:
+  contents: read
+concurrency:
+  group: shared
+jobs:
+  running:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: sleep 2400
