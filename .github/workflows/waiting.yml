@@ -1,0 +1,14 @@
+name: waiting
+on:
+  push:
+    paths: ["trigger/**"]
+permissions:
+  contents: read
+concurrency:
+  group: shared
+jobs:
+  waiting:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: echo waited
